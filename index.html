@@ -1,0 +1,131 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yaadon Ki Playlist - purani yaadon ki har playlist, ek jagah</title>
+<meta name="theme-color" content="#eef6fc"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Yaadon Ki Playlist"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--bg:#eef6fc;--moon:#12212e;--dim:#4d6578;--lamp:#0284c7;--t1:#0f172a;--t2:#475569;--t3:#94a3b8;--indigo:#4f46e5;--g1:rgba(255,255,255,.6);--g1b:rgba(255,255,255,.7);--g2:rgba(255,255,255,.78);--g3:rgba(255,255,255,.9);--rim:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -1px 1px rgba(0,0,0,.02);--s1:0 3px 10px -2px rgba(15,23,42,.05);--s2:0 10px 24px -6px rgba(15,23,42,.07),0 4px 10px -3px rgba(15,23,42,.03);--s3:0 18px 36px -10px rgba(15,23,42,.09)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--t1);font-family:Mukta,-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;font-size:16px;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}a{color:inherit;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px 40px}
+.nav{position:fixed;top:calc(env(safe-area-inset-top) + 10px);left:50%;transform:translateX(-50%);z-index:30;display:flex;gap:4px;padding:4px;border-radius:99px;background:var(--g2);border:1px solid var(--g2);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--s2),var(--rim)}
+.nav button,.nav a{display:flex;align-items:center;gap:6px;padding:8px 13px;border-radius:99px;font-size:13.5px;font-weight:600;color:var(--t2);white-space:nowrap}
+.nav .on{background:#fff;color:var(--lamp);box-shadow:var(--s1)}
+.hero{position:relative;height:540px;margin:0 -14px;overflow:hidden;background:linear-gradient(180deg,#0f8fe0 0%,#58b8f0 45%,#cfe8f8 80%,var(--bg) 100%)}
+.hero svg{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);width:200px}
+.hero .hp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 0%}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(238,246,252,.3) 65%,rgba(238,246,252,.75) 85%,var(--bg) 98%)}
+.hero h1{position:relative;z-index:2}.hero .pill{z-index:2}
+.hero h1{font-family:'Yatra One',Mukta,sans-serif;font-weight:400;font-size:38px;color:#fff;text-align:center;margin:0;padding-top:74px;text-shadow:0 3px 14px rgba(2,60,110,.35);letter-spacing:.5px}
+.pill{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);white-space:nowrap;padding:12px 22px;border-radius:99px;background:var(--g3);box-shadow:var(--s2),var(--rim);font-weight:700;color:var(--moon);font-size:15px}
+.kick{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 10px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.08em;color:var(--dim);font-weight:700}
+.kick b{background:#d1fae5;color:#047857;border-radius:99px;padding:4px 10px;font-size:10.5px}
+.glass{background:var(--g1);border:1px solid var(--g1b);border-radius:24px;box-shadow:var(--s2),var(--rim);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.sec{padding:18px}.sec h3{margin:0 0 4px;font-size:21px}.sec p{margin:0;color:var(--t2);font-size:14.5px;line-height:1.45}
+.disc{text-align:center;margin:30px 0 10px}.disc h2{margin:0;font-size:26px;line-height:1.2}.disc p{margin:6px 0 0;color:var(--t2);font-size:14.5px}
+.swp{display:inline-block;margin-top:10px;font-size:13px;color:var(--lamp);font-weight:600}
+.dc{padding:14px}.dtag{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.dtag span{display:inline-flex;gap:6px;align-items:center;background:rgba(147,130,248,.14);color:var(--indigo);border-radius:99px;padding:5px 11px;font-size:11px;font-weight:700;font-family:'JetBrains Mono',monospace}
+.dtag i{font-style:normal;font:600 12px 'JetBrains Mono',monospace;color:var(--t3)}
+.th{position:relative;border-radius:18px;aspect-ratio:16/9;overflow:hidden;display:grid;place-items:center;color:#fff}
+.th .big{font-family:'Yatra One',Mukta,sans-serif;font-size:54px;text-shadow:0 3px 12px rgba(0,0,0,.3)}
+.th .dom{position:absolute;left:10px;bottom:10px;background:rgba(15,23,42,.72);color:#fff;font:600 11px 'JetBrains Mono',monospace;border-radius:99px;padding:5px 10px}
+.th .bdg{position:absolute;right:10px;top:10px;background:#fbbf24;color:#451a03;font-size:11px;font-weight:700;border-radius:99px;padding:4px 10px}
+.dc h4,.card h4{margin:12px 0 4px;font-size:19px}.dc p,.card p{margin:0;color:var(--t2);font-size:14.5px;line-height:1.4}
+.tools{display:flex;gap:8px;margin:16px 0 4px}
+.search{flex:1;min-width:0;display:flex;gap:8px;align-items:center;background:var(--g3);border:1px solid var(--g3);border-radius:16px;padding:0 14px;box-shadow:var(--s1),var(--rim)}
+.search input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:16px;padding:13px 0;min-width:0;color:var(--t1)}
+.tools .btn{flex:none;padding:12px 14px}
+.btn{white-space:nowrap;background:linear-gradient(135deg,#fde047,#fbbf24);color:#422006;font-weight:700;padding:12px 16px;border-radius:16px;box-shadow:var(--s2),var(--rim);font-size:14px}
+.sort{display:flex;justify-content:flex-end;margin:8px 0}
+.sort select{font:600 13.5px Mukta,sans-serif;color:var(--t2);background:var(--g3);border:1px solid var(--g3);border-radius:12px;padding:8px 12px;box-shadow:var(--s1)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:0 -14px;padding-left:14px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:10px 16px;border-radius:99px;background:var(--g2);border:1px solid var(--g2);font-weight:600;font-size:14px;color:var(--t2);box-shadow:var(--s1)}
+.chip.on{background:var(--lamp);color:#fff;border-color:var(--lamp);box-shadow:0 8px 18px -6px rgba(2,132,199,.5)}
+.card{padding:14px;margin:0 0 16px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px}
+.lk{display:flex;gap:8px}.lk button{display:flex;gap:6px;align-items:center;background:var(--g3);border:1px solid var(--g3);border-radius:99px;padding:7px 13px;font-weight:600;font-size:13.5px;color:var(--t2);box-shadow:var(--s1)}
+.lk button.on{color:var(--lamp);border-color:rgba(2,132,199,.35)}
+.ct{font-size:12.5px;font-weight:600;color:var(--t2);background:#e2e8f0;border-radius:10px;padding:6px 11px}
+.act{display:flex;gap:8px;margin-top:12px;justify-content:flex-end}
+.ic{width:38px;height:38px;border-radius:50%;background:var(--g3);border:1px solid var(--g3);display:grid;place-items:center;box-shadow:var(--s1);font-size:16px;color:var(--t2)}.ic.on{color:var(--lamp)}
+.empty{text-align:center;color:var(--t2);padding:30px 10px}
+.foot{text-align:center;color:var(--t2);font-size:13px;margin:26px 0 6px}.foot a{color:var(--lamp);font-weight:600}
+.note{font-size:12.5px;color:var(--t2);line-height:1.5;margin:14px 2px}
+#inst{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:40;max-width:536px;margin:0 auto;padding:16px;border-radius:24px;background:var(--g3);border:1px solid #fff;box-shadow:var(--s3),var(--rim);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);display:none}
+#inst .h{display:flex;gap:12px;align-items:center}#inst img{width:42px;height:42px;border-radius:10px}
+#inst ol{margin:12px 0;padding:12px 12px 12px 30px;background:rgba(255,255,255,.7);border-radius:14px;font-size:14px;line-height:1.7}
+#inst .b{display:flex;justify-content:flex-end;gap:10px;align-items:center}#inst .ok{background:#0f172a;color:#fff;border-radius:12px;padding:9px 16px;font-weight:600}
+#top{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom) + 16px);z-index:20}
+.reveal{animation:up .35s ease-out both}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}}
+
+/* motion matched to reference: spring easing, hover lift, press, logo shine+glow, equalizer, shimmer */
+:root{--sp:cubic-bezier(.16,1,.3,1)}
+.card,.btn,.ic,.chip,.nav button,.nav a,select,.search{transition:transform .35s var(--sp),box-shadow .35s var(--sp),background-color .3s ease,border-color .3s ease,color .2s ease}
+@media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-5px);box-shadow:inset 0 1.5px 1.5px #fff,0 16px 28px -6px #0f172a17,0 6px 12px -3px #0f172a0a,0 0 0 1px #38bdf81f}.btn:hover{transform:translateY(-1px)}.ic:hover{transform:scale(1.04);color:var(--lamp)}.nav button:hover,.nav a:hover{background:#ffffffd9;transform:translateY(-1px)}}
+.card:active,.btn:active,.ic:active,.nav button:active,.chip:active{transform:scale(.96)}
+.lg{position:relative;display:inline-flex;flex:none}
+.lg::before{content:"";position:absolute;inset:-3px;border-radius:16px;background:linear-gradient(135deg,#38bdf8bf,#f43f5e99,#fbbf2480);filter:blur(8px);opacity:.65;animation:glow 3.5s ease-in-out infinite alternate}
+.lg i{position:absolute;inset:0;border-radius:14px;overflow:hidden;z-index:2;pointer-events:none}
+.lg i::after{content:"";position:absolute;top:-60%;left:-80%;width:260%;height:220%;background:linear-gradient(115deg,transparent 0,transparent 35%,rgba(255,255,255,.2) 42%,rgba(255,255,255,.95) 50%,rgba(56,189,248,.75) 53%,rgba(255,255,255,.95) 56%,rgba(255,255,255,.2) 64%,transparent 72%,transparent 100%);animation:shine 2.6s cubic-bezier(.4,0,.2,1) infinite}
+.lg img{position:relative;z-index:1;border-radius:14px}
+@keyframes glow{0%{opacity:.55;transform:scale(.96)}to{opacity:.85;transform:scale(1.04)}}
+@keyframes shine{0%{transform:translate(-100%) translateY(-30%)}65%,to{transform:translate(100%) translateY(30%)}}
+@keyframes eq{0%{transform:scaleY(.35)}to{transform:scaleY(1)}}
+@keyframes shm{0%{background-position:200% 0}to{background-position:-200% 0}}
+.eqb{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px;margin-right:8px;vertical-align:middle}
+.eqb b{width:2.5px;height:100%;background:#0284c7;border-radius:99px;transform-origin:bottom;animation:eq 1.2s ease-in-out infinite alternate}
+.eqb b:nth-child(2){animation-delay:-.4s}.eqb b:nth-child(3){animation-delay:-.8s}.eqb b:nth-child(4){animation-delay:-.2s}
+.sk{height:260px;border-radius:24px;margin:0 0 16px;background:linear-gradient(90deg,#e2e8f099,#f1f5f9f2,#e2e8f099);background-size:200% 100%;animation:shm 1.6s infinite ease-in-out}
+@keyframes pls{50%{opacity:.5}}.pls{animation:pls 2s cubic-bezier(.4,0,.6,1) infinite}
+@media(prefers-reduced-motion:reduce){.lg::before,.lg i::after,.eqb b,.sk,.pls{animation:none}}
+</style></head><body>
+<div class="nav"><button class="on" data-go="top">&#8962; Home</button><button data-go="list">&#9776; Sites</button><button id="nsv">&#9734; <span id="nc">0</span></button><button id="bk">&#8249; Back</button><button id="ex">Exit</button></div>
+<div class="wrap" id="app">
+<div class="hero"><h1>यादों की प्लेलिस्ट</h1>
+<img class="hp" src="hero.jpg" width="720" height="1280" alt="Man with a radio at sunset">
+<div class="pill"><span class="eqb"><b></b><b></b><b></b><b></b></span>पुरानी यादों की हर प्लेलिस्ट, एक जगह।</div></div>
+<div class="kick"><span>MY MUSIC SITES</span><b>&bull; HAND-PICKED</b></div>
+<div class="glass sec"><h3>Dp ki music sites</h3><p>Ek hi jagah par saari playlist sites. Kholne ke liye card ka arrow dabao.</p></div>
+<div class="disc"><h2>कुछ नया खोजें &bull; Discover Something New</h2><p>हर बार एक नई खोज &bull; A little treasure, every single time.</p><button class="swp" id="swp">&#8644; स्वाइप करके देखें &bull; Shuffle</button></div>
+<div class="glass dc" id="dc"></div>
+<div class="tools" id="list"><label class="search"><span style="color:var(--t3)">&#8981;</span><input id="q" type="search" placeholder="Search titles, vibes, domains..." autocomplete="off"></label><button class="btn" id="sur">Surprise Me</button></div>
+<div class="sort"><select id="so"><option value="az">A to Z</option><option value="liked">Most Liked</option><option value="new">Newest</option></select></div>
+<div class="chips" id="chips"></div>
+<div id="cards"><div class="sk"></div><div class="sk"></div></div>
+<div class="note">Likes and saves are stored on this phone only. Each card opens the site itself. Sign-in, community reviews and leaderboards need a server and are not part of this free static page.</div>
+<div class="foot">Prepared and designed by <a href="https://crackexam.co.in" target="_blank" rel="noopener">Crackexam.co.in Team</a></div>
+</div>
+<div id="inst"><div class="h"><span class="lg"><img src="icon-192.png" alt="" width="46" height="46"><i></i></span><div><b>Install Yaadon Ki Playlist</b><br><span style="color:var(--t2);font-size:13px">होम स्क्रीन पर जोड़ें &bull; App</span></div></div><div style="margin-top:12px;font-size:14px;color:var(--t2)">To install on your iPhone or iPad:</div><ol><li>Tap Share in Safari</li><li>Select Add to Home Screen</li><li>Tap Add in the top-right corner</li></ol><div class="b"><button id="inn" style="color:var(--t2)">Not now</button><button class="ok" id="ino">&#10003; Got it</button></div></div>
+<script>
+var CATS=[['all','सभी','All'],['party','पार्टी','Party'],['nineties','90s','90s Memories']];
+var CN={party:'पार्टी (Party)',nineties:'यादें (90s)'};
+var D=[],cat='all',LK={},SV=[],tm=null,cur=0;
+try{LK=JSON.parse(localStorage.getItem('ygL')||'{}');SV=JSON.parse(localStorage.getItem('ygS')||'[]')}catch(e){}
+function $(i){return document.getElementById(i)}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function sv(){try{localStorage.setItem('ygL',JSON.stringify(LK));localStorage.setItem('ygS',JSON.stringify(SV))}catch(e){}$('nc').textContent=SV.length}
+function thumb(s,badge){return '<div class="th" style="background:linear-gradient(135deg,'+s.g[0]+','+s.g[1]+')"><span class="big">'+esc(s.big)+'</span><span class="dom">'+esc(s.host)+'</span>'+(badge||'')+'</div>'}
+function disc(){var s=D[cur%D.length];if(!s)return;$('dc').innerHTML='<div class="dtag"><span>&#9889; अनोखी खोज &bull; RANDOM PICK</span><i>'+String(cur%D.length+1).padStart(2,'0')+' / '+String(D.length).padStart(2,'0')+'</i></div>'+thumb(s)+'<h4>'+esc(s.name)+'</h4><p>'+esc(s.desc)+'</p><div class="act"><a class="btn" href="'+s.url+'" target="_blank" rel="noopener">Open &#8599;</a></div>'}
+function cards(){var q=$('q').value.trim().toLowerCase(),so=$('so').value;var a=D.filter(function(s){return(cat=='all'||s.cat==cat)&&(!q||(s.name+' '+s.desc+' '+s.host).toLowerCase().indexOf(q)>=0)});
+ if(so=='az')a.sort(function(x,y){return x.name.localeCompare(y.name)});else if(so=='liked')a.sort(function(x,y){return(LK[y.id]==1)-(LK[x.id]==1)});else a.reverse();
+ $('cards').innerHTML=a.length?a.map(function(s,i){var l=LK[s.id]==1,d=LK[s.id]==-1,sv_=SV.indexOf(s.id)>=0;return '<div class="glass card reveal" style="animation-delay:'+i*60+'ms">'+thumb(s,i==0&&cat=='all'?'<span class="bdg">&#10024; NEW</span>':'')+'<h4>'+esc(s.name)+'</h4><p>'+esc(s.desc)+'</p><div class="row"><div class="lk"><button data-l="'+s.id+'" class="'+(l?'on':'')+'">&#128077; '+(l?1:0)+'</button><button data-d="'+s.id+'" class="'+(d?'on':'')+'">&#128078;</button></div><span class="ct">'+esc(CN[s.cat]||s.cat)+'</span></div><div class="act"><button class="ic" data-sh="'+s.id+'" aria-label="Share">&#8599;&#65038;</button><button class="ic'+(sv_?' on':'')+'" data-sv="'+s.id+'" aria-label="Save">'+(sv_?'&#9733;':'&#9734;')+'</button><a class="ic" href="'+s.url+'" target="_blank" rel="noopener" aria-label="Open">&#8599;</a></div></div>'}).join(''):'<div class="empty">Kuch nahi mila. Doosra shabd try karo.</div>'}
+function chips(){$('chips').innerHTML=CATS.map(function(c){return '<button class="chip'+(cat==c[0]?' on':'')+'" data-c="'+c[0]+'">'+c[1]+' '+c[2]+'</button>'}).join('')}
+document.addEventListener('click',function(e){var t=e.target.closest('[data-l],[data-d],[data-sv],[data-sh],[data-c],[data-go]');if(!t)return;
+ if(t.dataset.c){cat=t.dataset.c;chips();cards();return}
+ if(t.dataset.go){var el=t.dataset.go=='top'?document.body:$('list');window.scrollTo({top:t.dataset.go=='top'?0:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'});return}
+ var id=t.dataset.l||t.dataset.d||t.dataset.sv||t.dataset.sh;
+ if(t.dataset.l){LK[id]=LK[id]==1?0:1;sv();cards();return}if(t.dataset.d){LK[id]=LK[id]==-1?0:-1;sv();cards();return}
+ if(t.dataset.sv){var i=SV.indexOf(id);if(i>=0)SV.splice(i,1);else SV.push(id);sv();cards();return}
+ if(t.dataset.sh){var s=D.filter(function(x){return x.id==id})[0];if(navigator.share)navigator.share({title:s.name,url:s.url}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(s.url).then(function(){t.textContent='\u2713'});}});
+$('q').oninput=cards;$('so').onchange=cards;$('swp').onclick=function(){cur++;disc()};$('sur').onclick=function(){var s=D[Math.floor(Math.random()*D.length)];if(s)window.open(s.url,'_blank','noopener')};
+$('nsv').onclick=function(){cat='all';$('q').value='';chips();var a=D.filter(function(s){return SV.indexOf(s.id)>=0});if(!a.length){alert('Abhi kuch save nahi kiya. Card par star dabao.');return}$('cards').innerHTML='';D2=D;D=a;cards();D=D2;window.scrollTo({top:$('list').getBoundingClientRect().top+scrollY-70,behavior:'smooth'})};var D2;
+$('bk').onclick=function(){if(history.length>1)history.back();else window.scrollTo({top:0,behavior:'smooth'})};
+$('ex').onclick=function(){try{window.close()}catch(e){}alert('Band karne ke liye tab band karo ya app swipe karo.')};
+$('ino').onclick=$('inn').onclick=function(){$('inst').style.display='none';try{localStorage.setItem('ygI','1')}catch(e){}};
+if(/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone&&!localStorage.getItem('ygI'))setTimeout(function(){$('inst').style.display='block'},1500);
+fetch('sites.json').then(function(r){return r.json()}).then(function(j){D=j;sv();chips();disc();cards()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+</script></body></html>
